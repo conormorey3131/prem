@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <!-- 
+    IMPORTANT: Update the domain from "https://example.com" to your actual domain
+    when deploying to GitHub Pages (e.g., https://username.github.io/repo-name)
+    -->
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://example.com/</loc>
+        <lastmod>2024-12-16</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>1.0</priority>
+    </url>
+    
+    <!-- Contact Page -->
+    <url>
+        <loc>https://example.com/contact.html</loc>
+        <lastmod>2024-12-16</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    
+    <!-- 404 Page (typically not included, but here for completeness) -->
+    <!--
+    <url>
+        <loc>https://example.com/404.html</loc>
+        <lastmod>2024-12-16</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.1</priority>
+    </url>
+    -->
+</urlset>

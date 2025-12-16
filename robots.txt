@@ -1,0 +1,21 @@
+# Robots.txt for Premier Auto
+# Premium Vehicle Servicing & Repairs in Corbally, Limerick
+
+User-agent: *
+Allow: /
+
+# Important pages
+Allow: /index.html
+Allow: /contact.html
+Allow: /assets/
+
+# Block specific file types not relevant for search engines
+Disallow: /*.js$
+Disallow: /*.css$
+Disallow: /*.json$
+
+# Sitemap location - UPDATE DOMAIN
+Sitemap: https://example.com/sitemap.xml
+
+# Crawl-delay for better server performance
+Crawl-delay: 1
